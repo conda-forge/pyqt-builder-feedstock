@@ -24,7 +24,8 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools
+    - setuptools >=80
+    - setuptools_scm >=9.2
     - wheel
     - pip
   run:
@@ -40,6 +41,7 @@ test:
     - python {{ python_min }}
   commands:
     - pip check
+    - python -c "from importlib.metadata import version; v = version('PyQt-builder'); assert v == '{{ version }}', v"
 
 about:
   home: https://pyqt-builder.readthedocs.io/en/stable/
