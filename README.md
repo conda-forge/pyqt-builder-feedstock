@@ -3,7 +3,7 @@ About pyqt-builder-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pyqt-builder-feedstock/blob/main/LICENSE.txt)
 
-Home: https://www.riverbankcomputing.com/software/pyqt/
+Home: https://pyqt-builder.readthedocs.io/en/stable/
 
 Package license: BSD-2-Clause
 
